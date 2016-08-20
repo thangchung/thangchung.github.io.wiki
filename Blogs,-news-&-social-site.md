@@ -7,6 +7,16 @@
 - [hackernews](https://news.ycombinator.com/) - The news from developers.
 - [Security Blog](http://nordicapis.com/) - A lot of articles about security (OAuth, OpenId Connect...)
 
+## Blogs & slides of geeks
+### Slides
+- [benjchristensen](https://speakerdeck.com/benjchristensen) - A lot of articles about RxJava from the guy works at Netflix
+- [Reactive Design Patterns](http://www.slideshare.net/ZalandoTech/reactive-design-patterns-a-talk-by-typesafes-dr-roland-kuhn?ref=https://tech.zalando.de/blog/reactive-design-patterns/)
+
+### Blogs
+- [technologyconversations](https://technologyconversations.com) -  This blog about Devops 2.0 - docker, vagrant... 
+
+### Articles
+- [The Hardest Part About Microservices: Your Data](http://blog.christianposta.com/microservices/the-hardest-part-about-microservices-data/)
 
 ## News
 - [lifehacker](http://lifehacker.com/) - A lot of categories, improve English words.
