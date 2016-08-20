@@ -5,3 +5,6 @@
 
 ## Experiment 
 - [Simple Redux](https://css-tricks.com/learning-react-redux/) - Explain very details for building the react-redux stack.
+
+## Utilities
+- [Github emoji](http://www.webpagefx.com/tools/emoji-cheat-sheet/) - A lot of funnies icon there
