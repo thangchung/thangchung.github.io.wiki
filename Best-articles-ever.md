@@ -1,6 +1,13 @@
 
 ## Blogs & slides of geeks
+### Slides
 - [benjchristensen](https://speakerdeck.com/benjchristensen) - A lot of articles about RxJava from the guy works at Netflix
+
+### Blogs
+- 
+
+### Articles
+- [The Hardest Part About Microservices: Your Data](http://blog.christianposta.com/microservices/the-hardest-part-about-microservices-data/)
 
 ## Base knowledge 
 - [Eventually Consistent](http://www.allthingsdistributed.com/2008/12/eventually_consistent.html)
