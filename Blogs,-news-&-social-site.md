@@ -6,3 +6,7 @@
 - [dzone](https://dzone.com) - Software Developers hub.
 - [hackernews](https://news.ycombinator.com/) - The news from developers.
 - [Security Blog](http://nordicapis.com/) - A lot of articles about security (OAuth, OpenId Connect...)
+
+
+## News
+- [lifehacker](http://lifehacker.com/) - A lot of categories, improve English words.
