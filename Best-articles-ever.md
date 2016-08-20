@@ -2,6 +2,7 @@
 - [Eventually Consistent](http://www.allthingsdistributed.com/2008/12/eventually_consistent.html)
 - [Distributed Transaction](http://adrianmarriott.net/logosroot/papers/LifeBeyondTxns.pdf)
 - [The Log: What every software engineer should know about real-time data's unifying abstraction](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)
+- [Inside Queue Models: Markov Chains](https://robharrop.github.io/maths/performance/2016/04/27/queue-models-markov-chains.html)
 - [autopilotpattern](http://autopilotpattern.io/) - The autopilot pattern automates in the code the repetitive and boring operational tasks of an application, including startup, shutdown, scaling, and recovery from anticipated failure conditions for reliability, ease of use, and improved productivity.
 - [12 factors](https://12factor.net/) - In the modern era, software is commonly delivered as a service: called web apps, or software-as-a-service. The twelve-factor app is a methodology for building software-as-a-service apps.
 - [Push & Pull FRP](http://conal.net/papers/push-pull-frp/push-pull-frp.pdf) - Traditional article about Push vs Pull in FRP.
