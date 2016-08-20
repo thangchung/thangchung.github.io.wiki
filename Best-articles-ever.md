@@ -1,3 +1,7 @@
+
+## Blogs & slides of geeks
+- [benjchristensen](https://speakerdeck.com/benjchristensen) - A lot of articles about RxJava from the guy works at Netflix
+
 ## Base knowledge 
 - [Eventually Consistent](http://www.allthingsdistributed.com/2008/12/eventually_consistent.html)
 - [Distributed Transaction](http://adrianmarriott.net/logosroot/papers/LifeBeyondTxns.pdf)
