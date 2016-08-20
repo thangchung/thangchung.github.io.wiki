@@ -1,15 +1,3 @@
-
-## Blogs & slides of geeks
-### Slides
-- [benjchristensen](https://speakerdeck.com/benjchristensen) - A lot of articles about RxJava from the guy works at Netflix
-- [Reactive Design Patterns](http://www.slideshare.net/ZalandoTech/reactive-design-patterns-a-talk-by-typesafes-dr-roland-kuhn?ref=https://tech.zalando.de/blog/reactive-design-patterns/)
-
-### Blogs
-- 
-
-### Articles
-- [The Hardest Part About Microservices: Your Data](http://blog.christianposta.com/microservices/the-hardest-part-about-microservices-data/)
-
 ## Base knowledge 
 - [Eventually Consistent](http://www.allthingsdistributed.com/2008/12/eventually_consistent.html)
 - [Distributed Transaction](http://adrianmarriott.net/logosroot/papers/LifeBeyondTxns.pdf)
