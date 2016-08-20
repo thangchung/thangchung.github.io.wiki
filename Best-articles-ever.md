@@ -2,6 +2,7 @@
 ## Blogs & slides of geeks
 ### Slides
 - [benjchristensen](https://speakerdeck.com/benjchristensen) - A lot of articles about RxJava from the guy works at Netflix
+- [Reactive Design Patterns](https://speakerdeck.com/rigadevday/reactive-design-patterns-tools-of-the-trade-by-jamie-allen)
 
 ### Blogs
 - 
