@@ -4,6 +4,7 @@
 - [Functional Programming slides & video](http://www.lambdadays.org/#programme) - The events at Poland 2016.
   * [Functional, reactive UI programming with JavaScript](http://www.lambdadays.org/lambdadays2016/zaiste) - History of Functional Programming for front-end.
 - [Building an application using MSA & CQRS](https://www.ibm.com/developerworks/cloud/library/cl-build-app-using-microservices-and-cqrs-trs/index.html)
+- [Wy we use psake for .NET project](https://www.pluralsight.com/blog/software-development/psake-better-build-system-net)
 
 ## Experiment 
 - [Simple Redux](https://css-tricks.com/learning-react-redux/) - Explain very details for building the react-redux stack
