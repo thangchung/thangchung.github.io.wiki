@@ -7,4 +7,5 @@
 - [Distributed Transaction](http://adrianmarriott.net/logosroot/papers/LifeBeyondTxns.pdf)
 - [The Log: What every software engineer should know about real-time data's unifying abstraction](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)
 - [Push & Pull FRP](http://conal.net/papers/push-pull-frp/push-pull-frp.pdf) - Traditional article about Push vs Pull in FRP.
+- [Principles of Reactive Programming](https://github.com/dnvriend/reactive-programming) - These are my notes and study guide how I approach studying Principles of Reactive Programming from [Coursera](https://class.coursera.org/reactive-002)
 - [Limitation of FRP](http://lambda-the-ultimate.org/node/4900)
