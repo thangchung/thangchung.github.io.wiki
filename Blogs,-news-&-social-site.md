@@ -17,6 +17,7 @@
 
 ### Articles
 - [The Hardest Part About Microservices: Your Data](http://blog.christianposta.com/microservices/the-hardest-part-about-microservices-data/)
+- [Versioning API types](https://dzone.com/articles/api-versioning-methods-a-brief-reference-1)
 
 ## News
 - [lifehacker](http://lifehacker.com/) - A lot of categories, improve English words.
