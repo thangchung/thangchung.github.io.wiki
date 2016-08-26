@@ -10,5 +10,8 @@
 - [Simple Redux](https://css-tricks.com/learning-react-redux/) - Explain very details for building the react-redux stack
 - [RxJS with ReactJS](http://michalzalecki.com/use-rxjs-with-react/) - Use RxJS with React
 
+## Software Architecture
+- [How many types of CQRS](http://enterprisecraftsmanship.com/2015/04/20/types-of-cqrs/)
+
 ## Utilities
 - [Github emoji](http://www.webpagefx.com/tools/emoji-cheat-sheet/) - A lot of funnies icon there
