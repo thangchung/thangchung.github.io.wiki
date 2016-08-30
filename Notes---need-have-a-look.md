@@ -18,7 +18,7 @@
 - [Scale ASP.NET Core with docker swarm mode](http://tutorials.pluralsight.com/microsoft-net/scale-asp-net-core-apps-with-docker-swarm-mode)
 
 ## Comics
--[Top 10 comics](http://www.danylkoweb.com/Blog/top-10-technology-comics-on-the-web-I9)
+- [Top 10 comics](http://www.danylkoweb.com/Blog/top-10-technology-comics-on-the-web-I9)
 
 ## Utilities
 - [Github emoji](http://www.webpagefx.com/tools/emoji-cheat-sheet/) - A lot of funnies icon there
