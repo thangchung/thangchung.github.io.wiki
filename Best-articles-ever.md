@@ -11,3 +11,6 @@
 - [Operator-fusion (Part 1)](https://akarnokd.blogspot.co.uk/2016/03/operator-fusion-part-1.html) - 5+ generation of FP.
 - [Functional programming jargon](https://github.com/hemanth/functional-programming-jargon)
 - [Limitation of FRP](http://lambda-the-ultimate.org/node/4900)
+
+## Front-end
+- [How browser works](http://taligarsiel.com/Projects/howbrowserswork1.htm)
