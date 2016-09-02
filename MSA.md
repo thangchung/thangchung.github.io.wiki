@@ -1,0 +1,1 @@
+- [MSA intro](https://www.infoq.com/articles/microservices-intro) - The MSA implementation concepts (components, lib and fw used) from Chris Richardson.
