@@ -6,7 +6,6 @@
 - [reddit](https://www.reddit.com) - The news and articles for developers.
 - [dzone](https://dzone.com) - Software Developers hub.
 - [hackernews](https://news.ycombinator.com/) - The news from developers.
-- [Security Blog](http://nordicapis.com/) - A lot of articles about security (OAuth, OpenId Connect...)
 
 ## Blogs & slides of geeks
 ### Slides
