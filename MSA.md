@@ -1,1 +1,2 @@
 - [MSA intro](https://www.infoq.com/articles/microservices-intro) - The MSA implementation concepts (components, lib and fw used) from Chris Richardson.
+- [Loose coupling](https://dzone.com/articles/walking-the-microservices-path-towards-loose-coupl) - Loose coupling
