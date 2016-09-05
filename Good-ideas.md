@@ -1,1 +1,1 @@
-* [.NET Core](http://extensionmethod.net) - Extensions method and middleware site.
+* [.NET Core extension methods and middlewares](http://extensionmethod.net) -  Create a site like this site.
