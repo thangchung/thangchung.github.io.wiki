@@ -1,1 +1,2 @@
 * [.NET Core extension methods and middlewares](http://extensionmethod.net) -  Create a site like this site.
+  * [10 Extremely Useful .NET Extension Methods](http://www.danylkoweb.com/Blog/10-extremely-useful-net-extension-methods-8J)
