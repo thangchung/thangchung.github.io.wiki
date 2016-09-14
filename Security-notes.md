@@ -3,5 +3,9 @@
 - [MSA Security questions](http://www.grahamlea.com/2015/07/microservices-security-questions/)
 - [Top 10 for Web MVC - CommonLibs applying](http://www.codeproject.com/Articles/1116318/Points-to-Secure-Your-ASP-NET-MVC-Applications)
 
+## Articles
+- [Cloud Security Standards](http://www.twobotechnologies.com/blog/2012/08/cloud-security-standards.html) - OAuth 2.0 & Open Connect
+- [OAuth & OpenId Connect in depth](http://nordicapis.com/api-security-oauth-openid-connect-depth)
+
 ## Source codes
 - [microservice-security](https://github.com/william-tran/microservice-security) - The implementation security in MSA using spring security
