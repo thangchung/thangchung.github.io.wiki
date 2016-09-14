@@ -2,3 +2,4 @@
 - [MSA in practice](https://kasunpanorama.blogspot.com/2015/11/microservices-in-practice.html) - (*) very cool
 - [MSA intro](https://www.infoq.com/articles/microservices-intro) - The MSA implementation concepts (components, lib and fw used) from Chris Richardson.
 - [Loose coupling](https://dzone.com/articles/walking-the-microservices-path-towards-loose-coupl) - Loose coupling
+- [Testing Strategies](https://www.infosys.com/it-services/validation-solutions/white-papers/documents/microservices-testing-strategies.pdf)
