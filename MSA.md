@@ -4,6 +4,7 @@
 - [Loose coupling](https://dzone.com/articles/walking-the-microservices-path-towards-loose-coupl) - Loose coupling
 - [Testing Strategies](https://www.infosys.com/it-services/validation-solutions/white-papers/documents/microservices-testing-strategies.pdf)
 - [Architecting Microservices in .Net](http://www.slideshare.net/rbanks54/architecting-microservices-in-net) & [Microservices with .Net](http://www.slideshare.net/rbanks54/microservices-with-net-ndc-sydney-2016)
+- [Building a Microservices Architecture on Azure](https://darkin.wordpress.com/2015/09/28/building-a-microservices-architecture-on-azure-part-2/)
 - Multi-tenancy
   - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 1 - Design Considerations](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-1-Design-Considerations.html)
   - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 2 - Implementation](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-2-Implementation.html)
