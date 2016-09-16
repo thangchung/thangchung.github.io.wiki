@@ -8,3 +8,5 @@
 - Multi-tenancy
   - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 1 - Design Considerations](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-1-Design-Considerations.html)
   - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 2 - Implementation](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-2-Implementation.html)
+
+- [Slides in many topics](https://github.com/wasadigi/Teaching-MSE-SoftwareEngineeringAndArchitecture/tree/master/slides)
