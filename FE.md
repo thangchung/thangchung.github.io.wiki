@@ -1,1 +1,16 @@
 * [Performance comparision between Blaze, react, angular 1.x & 2.x](http://info.meteor.com/blog/comparing-performance-of-blaze-react-angular-meteor-and-angular-2-with-meteor)
+
+### React
+* [7 strengths of ReactJS that every programmer should know](https://vacuumlabs.com/blog/7-strengths-of-react-every-programmer-should-know-about)
+
+### Elm
+* [Elm official guide](https://guide.elm-lang.org) & [Docs](http://elm-lang.org/docs) & [Blogs](http://elm-lang.org/blog)
+* [2016 Keynotes](https://github.com/oldfartdeveloper/elm-conf-2016-notes)
+* [awesome-elm](https://github.com/isRuslan/awesome-elm)
+* [10 reasons should give Elm a try](https://medium.com/@tibastral/10-reasons-why-you-should-give-elm-a-try-62b56d305643#.d4qdhzb8j)
+* https://ohanhi.github.io/master-elm-1-why-elm.html
+* http://www.elmbark.com/2016/03/16/mainstream-elm-user-focused-design
+* https://auth0.com/blog/creating-your-first-elm-app-part-1/
+* https://medium.com/@diamondgfx/writing-a-full-site-in-phoenix-and-elm-a100804c9499#.j1xlbo2k4
+* http://tech.noredink.com/post/129641182738/building-a-live-validated-signup-form-in-elm
+* https://salsita.github.io/redux-elm
