@@ -6,4 +6,4 @@
 * [Hot vs Cold Observable](https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339#.h74qyxng9)
 
 ### Misc
-* [Intro to FRP](http://www.pacoworks.com/intro-to-frp/)
+* [Intro to FRP](http://www.pacoworks.com/intro-to-frp/) & [Intro to FRP extensions](http://blog.webrunners.de/series/reactive-extensions/)
