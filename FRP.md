@@ -1,6 +1,11 @@
 ### .NET
 * [Hot and Cold Observables Explains](http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx)
 * [Use subject or not](http://davesexton.com/blog/post/To-Use-Subject-Or-Not-To-Use-Subject.aspx)
+* [Testing Rx Queries using Virtual Time Scheduling](https://blogs.msdn.microsoft.com/rxteam/2012/06/14/testing-rx-queries-using-virtual-time-scheduling/)
+* Sample codes
+  * https://gist.github.com/gousiosg/5290793
+  * http://joseoncode.com/2011/06/17/event-driven-http-server-in-c-with-rx-and-httplistener/
+  * http://www.gousios.gr/blog/rx-vanity-pullreqs/
 
 ### RxJS
 * [Hot vs Cold Observable](https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339#.h74qyxng9)
