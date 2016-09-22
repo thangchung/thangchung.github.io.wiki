@@ -2,6 +2,7 @@
 
 ### React
 * [7 strengths of ReactJS that every programmer should know](https://vacuumlabs.com/blog/7-strengths-of-react-every-programmer-should-know-about)
+* [PERFORMANCE ENGINEERING WITH REACT](http://benchling.engineering/performance-engineering-with-react/)
 
 ### Elm
 * [Elm official guide](https://guide.elm-lang.org) & [Docs](http://elm-lang.org/docs) & [Blogs](http://elm-lang.org/blog)
