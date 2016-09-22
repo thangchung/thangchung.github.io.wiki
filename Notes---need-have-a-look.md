@@ -13,6 +13,7 @@
 ## Software Architecture
 - [How many types of CQRS](http://enterprisecraftsmanship.com/2015/04/20/types-of-cqrs/)
 - [Implementing CQRS in .NET](https://www.exceptionnotfound.net/implementing-cqrs-in-net-part-1-architecting-the-application/)
+- [DDD collection](http://blog.sapiensworks.com/topics/#domain-map-tutorials)
 
 ## Infrastructure
 - [Scale ASP.NET Core with docker swarm mode](http://tutorials.pluralsight.com/microsoft-net/scale-asp-net-core-apps-with-docker-swarm-mode)
