@@ -7,7 +7,8 @@
 
 ### Elm
 * [Elm tutorial](https://www.elm-tutorial.org)
-* [Elm official guide](https://guide.elm-lang.org) & [Docs](http://elm-lang.org/docs) & [Blogs](http://elm-lang.org/blog)
+* [Elm cheat sheet](https://github.com/izdi/elm-cheat-sheet)
+* [Elm weekly news](http://www.elmweekly.nl/)
 * [Architecture in Elm](https://gist.github.com/evancz/2b2ba366cae1887fe621) & [Elm Architecture Tutorial](https://github.com/evancz/elm-architecture-tutorial)
 * [2016 Keynotes](https://github.com/oldfartdeveloper/elm-conf-2016-notes)
 * [awesome-elm](https://github.com/isRuslan/awesome-elm)
