@@ -12,6 +12,7 @@
 * [`Elm's Order-Manager-Prototypes`](https://github.com/Southern-Exposure-Seed-Exchange/Order-Manager-Prototypes/tree/master/elm)
 * [Architecture in Elm](https://gist.github.com/evancz/2b2ba366cae1887fe621) & [Elm Architecture Tutorial](https://github.com/evancz/elm-architecture-tutorial)
 * [2016 Keynotes](https://github.com/oldfartdeveloper/elm-conf-2016-notes)
+* Real world of Elm [Part 1](http://engineering.truqu.com/2015/08/19/real-world-elm-part-1.html) & [Part 2](http://engineering.truqu.com/2015/09/25/real-world-elm-part-2.html)
 * [awesome-elm](https://github.com/isRuslan/awesome-elm)
 * [10 reasons should give Elm a try](https://medium.com/@tibastral/10-reasons-why-you-should-give-elm-a-try-62b56d305643#.d4qdhzb8j)
 * https://ohanhi.github.io/master-elm-1-why-elm.html
