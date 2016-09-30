@@ -1,6 +1,9 @@
 * [UNIDIRECTIONAL USER INTERFACE ARCHITECTURES](http://staltz.com/unidirectional-user-interface-architectures.html)
 * [Performance comparision between Blaze, react, angular 1.x & 2.x](http://info.meteor.com/blog/comparing-performance-of-blaze-react-angular-meteor-and-angular-2-with-meteor)
 
+### Functional Programming
+* [The Two Pillars of JavaScript — Pt 2: Functional Programming](https://medium.com/javascript-scene/the-two-pillars-of-javascript-pt-2-functional-programming-a63aa53a41a4#.839k3gagu)
+
 ### React
 * [7 strengths of ReactJS that every programmer should know](https://vacuumlabs.com/blog/7-strengths-of-react-every-programmer-should-know-about)
 * [PERFORMANCE ENGINEERING WITH REACT](http://benchling.engineering/performance-engineering-with-react/)
