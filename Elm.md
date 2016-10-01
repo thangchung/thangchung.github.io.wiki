@@ -1,2 +1,20 @@
+### Elm
+* [`Elm tutorial`](https://www.elm-tutorial.org)
+* [`Elm cheat sheet`](https://github.com/izdi/elm-cheat-sheet)
+* [`Elm weekly news`](http://www.elmweekly.nl/)
+* [Architecture in Elm](https://gist.github.com/evancz/2b2ba366cae1887fe621) & [Elm Architecture Tutorial](https://github.com/evancz/elm-architecture-tutorial)
+* [2016 Keynotes](https://github.com/oldfartdeveloper/elm-conf-2016-notes)
+* Real world of Elm [Part 1](http://engineering.truqu.com/2015/08/19/real-world-elm-part-1.html) & [Part 2](http://engineering.truqu.com/2015/09/25/real-world-elm-part-2.html)
+* [awesome-elm](https://github.com/isRuslan/awesome-elm)
+* [10 reasons should give Elm a try](https://medium.com/@tibastral/10-reasons-why-you-should-give-elm-a-try-62b56d305643#.d4qdhzb8j)
+* https://ohanhi.github.io/master-elm-1-why-elm.html
+* http://www.elmbark.com/2016/03/16/mainstream-elm-user-focused-design
+* https://auth0.com/blog/creating-your-first-elm-app-part-1/
+* https://medium.com/@diamondgfx/writing-a-full-site-in-phoenix-and-elm-a100804c9499#.j1xlbo2k4
+* http://tech.noredink.com/post/129641182738/building-a-live-validated-signup-form-in-elm
+* https://salsita.github.io/redux-elm
+
 ### Source codes
+* [`Elm's Order-Manager-Prototypes`](https://github.com/Southern-Exposure-Seed-Exchange/Order-Manager-Prototypes/tree/master/elm)
 * [elm-street-404 game](https://github.com/zalando/elm-street-404)
+* https://github.com/moarwick/elm-webpack-starter
