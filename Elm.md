@@ -19,3 +19,6 @@
 * [`Elm's Order-Manager-Prototypes`](https://github.com/Southern-Exposure-Seed-Exchange/Order-Manager-Prototypes/tree/master/elm)
 * [elm-street-404 game](https://github.com/zalando/elm-street-404)
 * https://github.com/moarwick/elm-webpack-starter
+
+### Develop Tools
+* [elm-light](https://github.com/rundis/elm-light) - The plugins for [LightTable editor](https://github.com/LightTable/LightTable)
