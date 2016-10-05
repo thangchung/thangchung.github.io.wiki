@@ -2,6 +2,7 @@
 * [Hot and Cold Observables Explains](http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx)
 * [Use subject or not](http://davesexton.com/blog/post/To-Use-Subject-Or-Not-To-Use-Subject.aspx)
 * [Testing Rx Queries using Virtual Time Scheduling](https://blogs.msdn.microsoft.com/rxteam/2012/06/14/testing-rx-queries-using-virtual-time-scheduling/)
+* [How Functional Reactive Programming (FRP) is Changing the Face of Web Development](http://www.codemag.com/article/1601071)
 * Sample codes
   * https://gist.github.com/gousiosg/5290793
   * http://joseoncode.com/2011/06/17/event-driven-http-server-in-c-with-rx-and-httplistener/
