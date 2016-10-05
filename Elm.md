@@ -3,6 +3,7 @@
 * [`Elm cheat sheet`](https://github.com/izdi/elm-cheat-sheet)
 * [`Elm weekly news`](http://www.elmweekly.nl/)
 * [Architecture in Elm](https://gist.github.com/evancz/2b2ba366cae1887fe621) & [Elm Architecture Tutorial](https://github.com/evancz/elm-architecture-tutorial)
+* [**So You Want to be a Functional Programmer (Part 5)**](https://medium.com/@cscalfani/so-you-want-to-be-a-functional-programmer-part-5-c70adc9cf56a#.840umshrz)
 * [2016 Keynotes](https://github.com/oldfartdeveloper/elm-conf-2016-notes)
 * Real world of Elm [Part 1](http://engineering.truqu.com/2015/08/19/real-world-elm-part-1.html) & [Part 2](http://engineering.truqu.com/2015/09/25/real-world-elm-part-2.html)
 * [awesome-elm](https://github.com/isRuslan/awesome-elm)
