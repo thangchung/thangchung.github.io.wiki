@@ -14,6 +14,7 @@
 - [Dataflow and Reactive Programming Systems](https://medium.com/@deepFriedCode.com/dataflow-and-reactive-programming-systems-8dcdb085015e#.2r2o6t151) - Von Neuman model included.
 - [Functional programming jargon](https://github.com/hemanth/functional-programming-jargon)
 - [Limitation of FRP](http://lambda-the-ultimate.org/node/4900)
+- [**Enterprise Software Architecture styles**](http://www.slideshare.net/arafkarsh/software-architecture-styles-64537120)
 
 ## Front-end
 - [How browser works](http://taligarsiel.com/Projects/howbrowserswork1.htm)
