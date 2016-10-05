@@ -10,6 +10,7 @@
 - [Push & Pull FRP](http://conal.net/papers/push-pull-frp/push-pull-frp.pdf) - Traditional article about Push vs Pull in FRP.
 - [Principles of Reactive Programming](https://github.com/dnvriend/reactive-programming) - These are my notes and study guide how I approach studying Principles of Reactive Programming from [Coursera](https://class.coursera.org/reactive-002)
 - [Operator-fusion (Part 1)](https://akarnokd.blogspot.co.uk/2016/03/operator-fusion-part-1.html) - 5+ generation of FP.
+- [Imperative vs declarative programming](https://medium.freecodecamp.com/imperative-vs-declarative-programming-283e96bf8aea#.if27mhrp9)
 - [Functional programming jargon](https://github.com/hemanth/functional-programming-jargon)
 - [Limitation of FRP](http://lambda-the-ultimate.org/node/4900)
 
