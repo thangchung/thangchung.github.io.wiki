@@ -17,7 +17,7 @@
 
 ### Source codes
 * [time-tracker](https://github.com/knewter/time-tracker) - With articles about Elm in the readme page also.
-* [elm-training](https://github.com/knledg/elm-training) - The good one - mock data on the server side.
+* [elm-tutorial-app](https://github.com/sporto/elm-tutorial-app) - The good one - mock data on the server side.
 * [phoenix-elm-chat](https://github.com/knewter/phoenix-elm-chat)
 * [`Elm's Order-Manager-Prototypes`](https://github.com/Southern-Exposure-Seed-Exchange/Order-Manager-Prototypes/tree/master/elm)
 * [elm-street-404 game](https://github.com/zalando/elm-street-404)
