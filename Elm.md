@@ -16,6 +16,7 @@
 
 ### Source codes
 * [time-tracker](https://github.com/knewter/time-tracker) - With articles about Elm in the readme page also.
+* [phoenix-elm-chat](https://github.com/knewter/phoenix-elm-chat)
 * [`Elm's Order-Manager-Prototypes`](https://github.com/Southern-Exposure-Seed-Exchange/Order-Manager-Prototypes/tree/master/elm)
 * [elm-street-404 game](https://github.com/zalando/elm-street-404)
 * https://github.com/moarwick/elm-webpack-starter
