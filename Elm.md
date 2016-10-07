@@ -1,3 +1,5 @@
+![Elm Architecture](https://raw.githubusercontent.com/notyy/learn_elm/master/elm_arch.png "Elm Architecture")
+
 ### Elm
 * [`Elm tutorial`](https://www.elm-tutorial.org)
 * [`Elm cheat sheet`](https://github.com/izdi/elm-cheat-sheet)
