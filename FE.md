@@ -10,4 +10,5 @@
 * [PERFORMANCE ENGINEERING WITH REACT](http://benchling.engineering/performance-engineering-with-react/)
 
 ### Misc
+* [Secrets of the JavaScript Ninja — The JavaScript Ecosystem](https://dzone.com/articles/secrets-javascript-ninja)
 * [microinteractions](http://microinteractions.com/)
