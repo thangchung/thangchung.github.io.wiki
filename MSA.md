@@ -12,3 +12,6 @@
   - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 1 - Design Considerations](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-1-Design-Considerations.html)
   - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 2 - Implementation](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-2-Implementation.html)
 - [Slides in many topics](https://github.com/wasadigi/Teaching-MSE-SoftwareEngineeringAndArchitecture/tree/master/slides)
+
+### Netflix
+- [Zuul 2 : The Netflix Journey to Asynchronous, Non-Blocking Systems](http://techblog.netflix.com/2016/09/zuul-2-netflix-journey-to-asynchronous.html)
