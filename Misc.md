@@ -1,0 +1,1 @@
+- [Sample Resume Cloud Architect](http://insights.dice.com/2013/05/02/sample-resume-cloud-architect/)
