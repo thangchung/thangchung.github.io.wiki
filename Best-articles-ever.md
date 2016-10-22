@@ -15,6 +15,7 @@
 - [Functional programming jargon](https://github.com/hemanth/functional-programming-jargon)
 - [Limitation of FRP](http://lambda-the-ultimate.org/node/4900)
 - [**Enterprise Software Architecture styles**](http://www.slideshare.net/arafkarsh/software-architecture-styles-64537120)
+- [Short, Self Contained, Correct (Compilable), Example](http://sscce.org)
 
 ## Front-end
 - [How browser works](http://taligarsiel.com/Projects/howbrowserswork1.htm)
