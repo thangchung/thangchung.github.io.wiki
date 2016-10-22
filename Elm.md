@@ -35,6 +35,7 @@
 * https://github.com/icidasset/quotes
 * https://github.com/rundis/albums
 * https://github.com/Gizra/generator-elmlang
+* https://github.com/Gizra/inbox-simulation
 
 
 ### Develop Tools
