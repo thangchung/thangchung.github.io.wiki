@@ -33,6 +33,8 @@
 * https://github.com/NoRedInk/take-home
 * https://github.com/elm-community/builtwithelm
 * https://github.com/icidasset/quotes
+* https://github.com/rundis/albums
+* https://github.com/Gizra/generator-elmlang
 
 
 ### Develop Tools
