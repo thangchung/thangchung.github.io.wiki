@@ -14,6 +14,7 @@
 
 ### Blogs
 - [technologyconversations](https://technologyconversations.com) -  This blog about Devops 2.0 - docker, vagrant... 
+- [State of JavaScript](http://stateofjs.com)
 
 ### Articles
 - [The Hardest Part About Microservices: Your Data](http://blog.christianposta.com/microservices/the-hardest-part-about-microservices-data/)
