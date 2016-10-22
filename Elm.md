@@ -28,5 +28,12 @@
 * [elm-street-404 game](https://github.com/zalando/elm-street-404)
 * https://github.com/moarwick/elm-webpack-starter
 
+### New source codes
+* https://github.com/evancz/react-elm-components
+* https://github.com/NoRedInk/take-home
+* https://github.com/elm-community/builtwithelm
+* https://github.com/icidasset/quotes
+
+
 ### Develop Tools
 * [elm-light](https://github.com/rundis/elm-light) - The plugins for [LightTable editor](https://github.com/LightTable/LightTable)
