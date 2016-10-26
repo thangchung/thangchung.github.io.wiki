@@ -1,8 +1,5 @@
-![Elm Architecture](https://raw.githubusercontent.com/notyy/learn_elm/master/elm_arch.png "Elm Architecture")
-
-![Elm Architecture Details](https://scontent-sin6-1.xx.fbcdn.net/v/t1.0-9/14568156_10154586193039127_665360975020886278_n.jpg?oh=d395d0b1026eda55f3fcc0e16690773f&oe=58747B0A "Elm Architecture Details")
-
 ### Elm
+* [Asynchronous Functional Reactive Programming for GUIs](http://people.seas.harvard.edu/~chong/pubs/pldi13-elm.pdf)
 * [`Elm tutorial`](https://www.elm-tutorial.org)
 * [`Elm cheat sheet`](https://github.com/izdi/elm-cheat-sheet)
 * [`Elm weekly news`](http://www.elmweekly.nl/)
@@ -40,3 +37,7 @@
 
 ### Develop Tools
 * [elm-light](https://github.com/rundis/elm-light) - The plugins for [LightTable editor](https://github.com/LightTable/LightTable)
+
+![Elm Architecture](https://raw.githubusercontent.com/notyy/learn_elm/master/elm_arch.png "Elm Architecture")
+
+![Elm Architecture Details](https://scontent-sin6-1.xx.fbcdn.net/v/t1.0-9/14568156_10154586193039127_665360975020886278_n.jpg?oh=d395d0b1026eda55f3fcc0e16690773f&oe=58747B0A "Elm Architecture Details")
