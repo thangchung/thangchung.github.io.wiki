@@ -1,5 +1,6 @@
 ### Elm
 * [Asynchronous Functional Reactive Programming for GUIs](http://people.seas.harvard.edu/~chong/pubs/pldi13-elm.pdf)
+* [Programming with Elm](https://csmith111.gitbooks.io/functional-reactive-programming-with-elm) - **Good book that explains about functional programming**.
 * [`Elm tutorial`](https://www.elm-tutorial.org)
 * [`Elm cheat sheet`](https://github.com/izdi/elm-cheat-sheet)
 * [`Elm weekly news`](http://www.elmweekly.nl/)
