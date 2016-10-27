@@ -19,6 +19,7 @@
 * https://salsita.github.io/redux-elm
 
 ### Technics
+* [BUILDING A SINGLE PAGE APPLICATION WITH ELM](http://7sharpnine.com/2016/10/03/building-an-spa-with-elm/)
 * [i18n Type Safety](http://www.gizra.com/content/elm-i18n-type-safety/)
 
 ### Source codes
