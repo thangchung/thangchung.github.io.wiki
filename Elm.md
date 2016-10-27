@@ -18,6 +18,9 @@
 * http://tech.noredink.com/post/129641182738/building-a-live-validated-signup-form-in-elm
 * https://salsita.github.io/redux-elm
 
+### Technics
+* [i18n Type Safety](http://www.gizra.com/content/elm-i18n-type-safety/)
+
 ### Source codes
 * [time-tracker](https://github.com/knewter/time-tracker) - With articles about Elm in the readme page also.
 * [elm-tutorial-app](https://github.com/sporto/elm-tutorial-app) - The good one - mock data on the server side.
