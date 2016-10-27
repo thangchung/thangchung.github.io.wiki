@@ -21,6 +21,7 @@
 ### Technics
 * [BUILDING A SINGLE PAGE APPLICATION WITH ELM](http://7sharpnine.com/2016/10/03/building-an-spa-with-elm/)
 * [i18n Type Safety](http://www.gizra.com/content/elm-i18n-type-safety/)
+* [Integrated with the wordpress's plugin](https://deliciousbrains.com/building-reactive-wordpress-plugins-part-3-elm/)
 
 ### Source codes
 * [time-tracker](https://github.com/knewter/time-tracker) - With articles about Elm in the readme page also.
