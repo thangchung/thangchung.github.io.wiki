@@ -9,6 +9,7 @@
 * [7 strengths of ReactJS that every programmer should know](https://vacuumlabs.com/blog/7-strengths-of-react-every-programmer-should-know-about)
 * [PERFORMANCE ENGINEERING WITH REACT](http://benchling.engineering/performance-engineering-with-react/)
 * [A minimalistic framework for server-rendered React applications](https://github.com/zeit/next.js) - Good one, need to try when we use ReactJS + Redux application.
+* Project: [Guide to setup project skeleton using ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow](https://github.com/verekia/js-stack-from-scratch)
 
 ### Misc
 * [Secrets of the JavaScript Ninja — The JavaScript Ecosystem](https://dzone.com/articles/secrets-javascript-ninja)
