@@ -19,3 +19,4 @@
 
 ## Front-end
 - [How browser works](http://taligarsiel.com/Projects/howbrowserswork1.htm)
+- [7 Principles of Rich Web Applications](http://rauchg.com/2014/7-principles-of-rich-web-applications/)
