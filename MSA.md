@@ -3,6 +3,7 @@
 - [12 factors applied to MSA](https://www.nginx.com/blog/microservices-reference-architecture-nginx-twelve-factor-app/)
 - [MSA intro](https://www.infoq.com/articles/microservices-intro) - The MSA implementation concepts (components, lib and fw used) from Chris Richardson.
 - [Design and implement the Bounded Context in MSA](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson) - **Other cool article by Chris Richardson**.
+- [Using access tokens to secure microservices](https://developer.ibm.com/wasdev/docs/using-access-tokens-secure-microservices/) - **The best one that describe to use the OpenID Connect standard.**
 - [Loose coupling](https://dzone.com/articles/walking-the-microservices-path-towards-loose-coupl) - Loose coupling
 - [Testing Strategies](https://www.infosys.com/it-services/validation-solutions/white-papers/documents/microservices-testing-strategies.pdf)
 - [Architecting Microservices in .Net](http://www.slideshare.net/rbanks54/architecting-microservices-in-net) & [Microservices with .Net](http://www.slideshare.net/rbanks54/microservices-with-net-ndc-sydney-2016)
