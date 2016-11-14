@@ -8,6 +8,7 @@
 * [Building Distributed Applications and Microservices-Based Apps on Azure Container Service](https://mva.microsoft.com/en-US/training-courses/building-distributed-applications-and-microservices-based-apps-on-azure-container-service-16521?l=9jV5vWHdC_8906218965)
 
 ### Projects
+* [MyWorld](https://github.com/CESARDELATORRE/MyWorld) & [ServiceFabricPoCs](https://github.com/CESARDELATORRE/ServiceFabricPoCs)
 * [ServiceFabricAuction](https://github.com/JeffreyRichter/ServiceFabricAuction)
 * [FabricJournalService](https://github.com/ReubenBond/FabricJournalService)
 * [CQRS-Playground](https://github.com/AFASResearch/CQRS-Playground)
