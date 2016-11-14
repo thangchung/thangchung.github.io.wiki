@@ -1,8 +1,16 @@
 ### Articles
 * [Microsoft Azure - Azure Service Fabric and the Microservices Architecture](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx?f=255&MSPPError=-2147217396)
+* [Best resource from Microsoft](https://github.com/Azure/azure-content/tree/master/articles/service-fabric)
+* [Microservices based application on the Azure compute platform](https://articles.microservices.com/microservices-based-application-on-the-azure-compute-platform-ea6b12c28782#.d1ynldh6o)
+* [Azure Service Fabric Introduction](https://blog.geist.no/azure-service-fabric-introduction-getting-it-running/)
 
 ### Training Courses
 * [Building Distributed Applications and Microservices-Based Apps on Azure Container Service](https://mva.microsoft.com/en-US/training-courses/building-distributed-applications-and-microservices-based-apps-on-azure-container-service-16521?l=9jV5vWHdC_8906218965)
+
+### Projects
+* [ServiceFabricAuction](https://github.com/JeffreyRichter/ServiceFabricAuction)
+* [FabricJournalService](https://github.com/ReubenBond/FabricJournalService)
+* [CQRS-Playground](https://github.com/AFASResearch/CQRS-Playground)
 
 ### Case Study
 * [Set of case-studies](https://blogs.msdn.microsoft.com/azureservicefabric/tag/case-study/)
