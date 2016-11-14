@@ -16,6 +16,7 @@
 - [Limitation of FRP](http://lambda-the-ultimate.org/node/4900)
 - [**Enterprise Software Architecture styles**](http://www.slideshare.net/arafkarsh/software-architecture-styles-64537120)
 - [Short, Self Contained, Correct (Compilable), Example](http://sscce.org)
+- [Service discovery at Stripe](https://stripe.com/blog/service-discovery-at-stripe)
 
 ### Computer Science
 - [Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.rmqmb3xbe) - The world’s easiest introduction to Machine Learning.
