@@ -9,6 +9,7 @@
 
 ### Projects
 * [MyWorld](https://github.com/CESARDELATORRE/MyWorld) & [ServiceFabricPoCs](https://github.com/CESARDELATORRE/ServiceFabricPoCs)
+* [OrderService](https://github.com/wmccullough/OrderService) & [ServiceFabric-GalaxyService: sample use transaction scope](https://github.com/hakant/ServiceFabric-GalaxyService)
 * [ServiceFabricAuction](https://github.com/JeffreyRichter/ServiceFabricAuction)
 * [FabricJournalService](https://github.com/ReubenBond/FabricJournalService)
 * [CQRS-Playground](https://github.com/AFASResearch/CQRS-Playground)
