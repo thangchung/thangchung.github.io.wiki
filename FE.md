@@ -1,3 +1,4 @@
+* [The SAM Pattern](http://sam.js.org/)
 * [UNIDIRECTIONAL USER INTERFACE ARCHITECTURES](http://staltz.com/unidirectional-user-interface-architectures.html)
 * [Performance comparision between Blaze, react, angular 1.x & 2.x](http://info.meteor.com/blog/comparing-performance-of-blaze-react-angular-meteor-and-angular-2-with-meteor)
 * [Ng2 vs React](https://medium.freecodecamp.com/angular-2-versus-react-there-will-be-blood-66595faafd51#.bgwx9dxko)
