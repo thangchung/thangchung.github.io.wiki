@@ -21,6 +21,9 @@
 ### Computer Science
 - [Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.rmqmb3xbe) - The world’s easiest introduction to Machine Learning.
 
+### Presentation
+- [Simple make easy](https://www.infoq.com/presentations/Simple-Made-Easy)
+
 ## Front-end
 - [How browser works](http://taligarsiel.com/Projects/howbrowserswork1.htm)
 - [7 Principles of Rich Web Applications](http://rauchg.com/2014/7-principles-of-rich-web-applications/)
