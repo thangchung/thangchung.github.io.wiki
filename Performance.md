@@ -1,0 +1,1 @@
+- [5 Free Tools that Test and Optimize Web Performance](https://dzone.com/articles/5-free-tools-that-test-and-optimize-web-performanc)
