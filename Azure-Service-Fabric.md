@@ -7,6 +7,7 @@
 
 ### Multi-tenancy
 * [Developing Multi-tenant Applications for the Cloud](https://msdn.microsoft.com/en-us/library/ff966499.aspx?f=255&MSPPError=-2147217396)
+* [Discussion: Azure Service Fabric Multi-Tenancy](http://stackoverflow.com/questions/35247726/azure-service-fabric-multi-tenancy)
 
 ### Training Courses
 * [Building Distributed Applications and Microservices-Based Apps on Azure Container Service](https://mva.microsoft.com/en-US/training-courses/building-distributed-applications-and-microservices-based-apps-on-azure-container-service-16521?l=9jV5vWHdC_8906218965)
