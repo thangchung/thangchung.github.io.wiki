@@ -1,5 +1,6 @@
 ### Articles
 * [Microsoft Azure - Azure Service Fabric and the Microservices Architecture](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx?f=255&MSPPError=-2147217396)
+* [A Tryst with Microservices on Microsoft Azure ServiceFabric - Multi-tenancy](https://medium.com/@TwittArchan/a-tryst-with-microservices-on-microsoft-azure-servicefabric-cd289b5ffd3c#.a5nbva3sc)
 * [Best resource from Microsoft](https://github.com/Azure/azure-content/tree/master/articles/service-fabric)
 * [Microservices based application on the Azure compute platform](https://articles.microservices.com/microservices-based-application-on-the-azure-compute-platform-ea6b12c28782#.d1ynldh6o)
 * [Azure Service Fabric Introduction](https://blog.geist.no/azure-service-fabric-introduction-getting-it-running/)
