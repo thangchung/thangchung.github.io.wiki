@@ -7,6 +7,7 @@
 * [The Two Pillars of JavaScript — Pt 2: Functional Programming](https://medium.com/javascript-scene/the-two-pillars-of-javascript-pt-2-functional-programming-a63aa53a41a4#.839k3gagu)
 
 ### React
+* [Getting Started with Redux by Dan Abramov](https://egghead.io/lessons/javascript-redux-reducer-composition-with-objects)
 * [7 strengths of ReactJS that every programmer should know](https://vacuumlabs.com/blog/7-strengths-of-react-every-programmer-should-know-about)
 * [**Rules For Structuring (Redux) Applications**](http://jaysoo.ca/2016/02/28/organizing-redux-application/)
 * [PERFORMANCE ENGINEERING WITH REACT](http://benchling.engineering/performance-engineering-with-react/)
