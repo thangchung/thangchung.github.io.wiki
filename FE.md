@@ -13,6 +13,8 @@
 * [PERFORMANCE ENGINEERING WITH REACT](http://benchling.engineering/performance-engineering-with-react/)
 * [A minimalistic framework for server-rendered React applications](https://github.com/zeit/next.js) - Good one, need to try when we use ReactJS + Redux application.
 * Project: [Guide to setup project skeleton using ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow](https://github.com/verekia/js-stack-from-scratch)
+* Deployment:
+  - [How to Develop and Deploy React Applications Easily and Fast With Webpack, ES6+ and Docker](http://blog.teracy.com/2016/11/07/how-to-develop-and-deploy-react-applications-easily-and-fast-with-webpack-es6-plus-and-docker/)
 
 ### Misc
 * [Secrets of the JavaScript Ninja — The JavaScript Ecosystem](https://dzone.com/articles/secrets-javascript-ninja)
