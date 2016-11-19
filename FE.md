@@ -12,7 +12,10 @@
 * [**Rules For Structuring (Redux) Applications**](http://jaysoo.ca/2016/02/28/organizing-redux-application/)
 * [PERFORMANCE ENGINEERING WITH REACT](http://benchling.engineering/performance-engineering-with-react/)
 * [A minimalistic framework for server-rendered React applications](https://github.com/zeit/next.js) - Good one, need to try when we use ReactJS + Redux application.
-* Project: [Guide to setup project skeleton using ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow](https://github.com/verekia/js-stack-from-scratch)
+* Full guidance 
+  - [Guide to setup project skeleton using ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow](https://github.com/verekia/js-stack-from-scratch)
+  - [React Tutorial: Cloning Yelp](https://www.fullstackreact.com/articles/react-tutorial-cloning-yelp/)
+  - [Build a Real World App with React & Redux](https://thinkster.io/tutorials/build-a-real-world-react-redux-application)
 * Deployment:
   - [How to Develop and Deploy React Applications Easily and Fast With Webpack, ES6+ and Docker](http://blog.teracy.com/2016/11/07/how-to-develop-and-deploy-react-applications-easily-and-fast-with-webpack-es6-plus-and-docker/)
 
