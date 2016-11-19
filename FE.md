@@ -14,6 +14,7 @@
 * [A minimalistic framework for server-rendered React applications](https://github.com/zeit/next.js) - Good one, need to try when we use ReactJS + Redux application.
 * Full guidance 
   - [Guide to setup project skeleton using ES6, Babel, Gulp, ESLint, React, Redux, Webpack, Immutable, Mocha, Chai, Sinon, and Flow](https://github.com/verekia/js-stack-from-scratch)
+  - [Full-Stack Redux Tutorial](https://teropa.info/blog/2015/09/10/full-stack-redux-tutorial.html)
   - [React Tutorial: Cloning Yelp](https://www.fullstackreact.com/articles/react-tutorial-cloning-yelp/)
   - [Build a Real World App with React & Redux](https://thinkster.io/tutorials/build-a-real-world-react-redux-application)
 * Deployment:
