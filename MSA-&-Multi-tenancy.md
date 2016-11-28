@@ -10,10 +10,13 @@
 - [Cutting Edge - Message-Based Business Logic in Practice](https://msdn.microsoft.com/magazine/mt763230?MC=.NET&f=255&MSPPError=-2147217396)
 - [**Real-World Containerization**](https://blogs.msdn.microsoft.com/allthingscontainer/2016/09/12/real-world-containerization-monolithic-applications-microservices-distributed-computing-containerization-point-of-sale-software/)
 - [Building a Microservices Architecture on Azure](https://darkin.wordpress.com/2015/09/28/building-a-microservices-architecture-on-azure-part-2/)
-- **Multi-tenancy**
-  - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 1 - Design Considerations](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-1-Design-Considerations.html)
-  - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 2 - Implementation](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-2-Implementation.html)
 - [Slides in many topics](https://github.com/wasadigi/Teaching-MSE-SoftwareEngineeringAndArchitecture/tree/master/slides)
+
+### **Multi-tenancy**
+- [Identity management for multitenant applications in Microsoft Azure](https://docs.microsoft.com/en-us/azure/guidance/guidance-multitenant-identity)
+- [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 1 - Design Considerations](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-1-Design-Considerations.html)
+- [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 2 - Implementation](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-2-Implementation.html)
+
 
 ### Netflix
 - [Zuul 2 : The Netflix Journey to Asynchronous, Non-Blocking Systems](http://techblog.netflix.com/2016/09/zuul-2-netflix-journey-to-asynchronous.html)
