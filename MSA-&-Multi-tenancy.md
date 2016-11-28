@@ -14,6 +14,7 @@
 
 ### **Multi-tenancy**
 - [Identity management for multitenant applications in Microsoft Azure](https://docs.microsoft.com/en-us/azure/guidance/guidance-multitenant-identity)
+- [Scaling a Multi-Tenant Application with Azure DocumentDB](https://azure.microsoft.com/en-gb/blog/scaling-a-multi-tenant-application-with-azure-documentdb-2/)
 - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 1 - Design Considerations](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-1-Design-Considerations.html)
 - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 2 - Implementation](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-2-Implementation.html)
 
