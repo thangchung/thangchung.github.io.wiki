@@ -9,7 +9,7 @@
 ### React
 * [Getting Started with Redux by Dan Abramov](https://egghead.io/lessons/javascript-redux-reducer-composition-with-objects)
 * [React.JS Top 10 Articles in October](https://medium.mybridge.co/react-js-top-ten-in-october-48998cdde5a3#.ypkxli9is)
-* [7 strengths of ReactJS that every programmer should know](https://vacuumlabs.com/blog/7-strengths-of-react-every-programmer-should-know-about)
+* [How To Scale React Applications](https://www.smashingmagazine.com/2016/09/how-to-scale-react-applications/)
 * [**Rules For Structuring (Redux) Applications**](http://jaysoo.ca/2016/02/28/organizing-redux-application/)
 * [PERFORMANCE ENGINEERING WITH REACT](http://benchling.engineering/performance-engineering-with-react/)
 * [A minimalistic framework for server-rendered React applications](https://github.com/zeit/next.js) - Good one, need to try when we use ReactJS + Redux application.
