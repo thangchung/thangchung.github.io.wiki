@@ -23,6 +23,7 @@
 
 ### Vue
 - [The prgressive FW](https://docs.google.com/presentation/d/1WnYsxRMiNEArT3xz7xXHdKeH1C-jT92VxmptghJb5Es/edit#slide=id.g5fc474681_0186)
+- [vue UK](http://vuejs.uk/)
 
 ### Misc
 * [Secrets of the JavaScript Ninja — The JavaScript Ecosystem](https://dzone.com/articles/secrets-javascript-ninja)
