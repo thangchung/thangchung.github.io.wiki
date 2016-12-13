@@ -21,6 +21,9 @@
 * Deployment:
   - [How to Develop and Deploy React Applications Easily and Fast With Webpack, ES6+ and Docker](http://blog.teracy.com/2016/11/07/how-to-develop-and-deploy-react-applications-easily-and-fast-with-webpack-es6-plus-and-docker/)
 
+### Vue
+- [The prgressive FW](https://docs.google.com/presentation/d/1WnYsxRMiNEArT3xz7xXHdKeH1C-jT92VxmptghJb5Es/edit#slide=id.g5fc474681_0186)
+
 ### Misc
 * [Secrets of the JavaScript Ninja — The JavaScript Ecosystem](https://dzone.com/articles/secrets-javascript-ninja)
 * [microinteractions](http://microinteractions.com/)
