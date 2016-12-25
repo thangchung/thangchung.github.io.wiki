@@ -7,6 +7,7 @@
 * [The Two Pillars of JavaScript — Pt 2: Functional Programming](https://medium.com/javascript-scene/the-two-pillars-of-javascript-pt-2-functional-programming-a63aa53a41a4#.839k3gagu)
 
 ### React
+* [reactkungfu news](http://reactkungfu.com/)
 * [Getting Started with Redux by Dan Abramov](https://egghead.io/lessons/javascript-redux-reducer-composition-with-objects)
 * [React.JS Top 10 Articles in October](https://medium.mybridge.co/react-js-top-ten-in-october-48998cdde5a3#.ypkxli9is)
 * [How To Scale React Applications](https://www.smashingmagazine.com/2016/09/how-to-scale-react-applications/)
