@@ -1,3 +1,4 @@
+* [**Frontend Architecture for Design Systems**](https://www.safaribooksonline.com/library/view/frontend-architecture-for/9781491926772/) 
 * [The SAM Pattern](http://sam.js.org/)
 * [UNIDIRECTIONAL USER INTERFACE ARCHITECTURES](http://staltz.com/unidirectional-user-interface-architectures.html)
 * [Performance comparision between Blaze, react, angular 1.x & 2.x](http://info.meteor.com/blog/comparing-performance-of-blaze-react-angular-meteor-and-angular-2-with-meteor)
