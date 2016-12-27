@@ -1,5 +1,6 @@
 ### React
 * [Top 10-2016](https://medium.mybridge.co/react-js-top-10-articles-in-november-b3c378ae8daa#.prvs07gxt)
+
 ### Redux 
 * [Solving Redux’s shortcoming in 150 LOCs](https://medium.com/@matt.krick/solving-redux-s-shortcoming-in-150-locs-540979ce6cf9#.h5rm42z42)
 * [How to handle state in React](https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c#.2290ekr6f) and [How to handle React context in a reliable way.](How to handle React context in a reliable way.)
