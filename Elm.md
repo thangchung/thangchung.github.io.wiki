@@ -1,3 +1,6 @@
+### Elm newer 🥇 
+* [Why Elm](http://elmprogramming.com/why-elm.html)
+* [Designing a Reliable API Call Component with SAM](http://www.ebpml.org/blog15/2015/06/designing-a-reliable-api-call-component-with-sam/)
 ### Elm
 * [Asynchronous Functional Reactive Programming for GUIs](http://people.seas.harvard.edu/~chong/pubs/pldi13-elm.pdf)
 * [Programming with Elm](https://csmith111.gitbooks.io/functional-reactive-programming-with-elm) - **Good book that explains about functional programming**.
