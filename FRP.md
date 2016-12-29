@@ -9,8 +9,8 @@
   * http://www.gousios.gr/blog/rx-vanity-pullreqs/
 
 ### FP
-* [Guide to FP](https://drboolean.gitbooks.io/mostly-adequate-guide/content/)
-* [Functional-Light JavaScript](https://github.com/getify/Functional-Light-JS)
+* [Guide to FP (book)](https://drboolean.gitbooks.io/mostly-adequate-guide/content/)
+* [Functional-Light JavaScript (book)](https://github.com/getify/Functional-Light-JS)
 
 ### RxJS
 * [Hot vs Cold Observable](https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339#.h74qyxng9)
