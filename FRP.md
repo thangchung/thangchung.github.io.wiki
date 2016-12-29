@@ -8,6 +8,10 @@
   * http://joseoncode.com/2011/06/17/event-driven-http-server-in-c-with-rx-and-httplistener/
   * http://www.gousios.gr/blog/rx-vanity-pullreqs/
 
+### FP
+* [Guide to FP](https://drboolean.gitbooks.io/mostly-adequate-guide/content/)
+* [Functional-Light JavaScript](https://github.com/getify/Functional-Light-JS)
+
 ### RxJS
 * [Hot vs Cold Observable](https://medium.com/@benlesh/hot-vs-cold-observables-f8094ed53339#.h74qyxng9)
 
