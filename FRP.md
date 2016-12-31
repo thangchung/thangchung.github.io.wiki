@@ -9,6 +9,7 @@
   * http://www.gousios.gr/blog/rx-vanity-pullreqs/
 
 ### FP
+* [Introduction to Functional Programming](https://sidburn.github.io/blog/2016/05/20/introduction-to-functional-programming)
 * [Guide to FP (book)](https://drboolean.gitbooks.io/mostly-adequate-guide/content/)
 * [Functional-Light JavaScript (book)](https://github.com/getify/Functional-Light-JS)
 
