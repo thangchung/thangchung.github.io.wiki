@@ -22,6 +22,7 @@
 - [Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.rmqmb3xbe) - The world’s easiest introduction to Machine Learning.
 
 ### Presentation
+- [Awesome talks](https://github.com/JanVanRyswyck/awesome-talks)
 - [Simple make easy](https://www.infoq.com/presentations/Simple-Made-Easy)
 
 ## Front-end
