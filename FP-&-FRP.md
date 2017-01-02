@@ -1,12 +1,14 @@
 ### .NET
-* [Hot and Cold Observables Explains](http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx)
-* [Use subject or not](http://davesexton.com/blog/post/To-Use-Subject-Or-Not-To-Use-Subject.aspx)
 * [Testing Rx Queries using Virtual Time Scheduling](https://blogs.msdn.microsoft.com/rxteam/2012/06/14/testing-rx-queries-using-virtual-time-scheduling/)
 * [How Functional Reactive Programming (FRP) is Changing the Face of Web Development](http://www.codemag.com/article/1601071)
 * Sample codes
   * https://gist.github.com/gousiosg/5290793
   * http://joseoncode.com/2011/06/17/event-driven-http-server-in-c-with-rx-and-httplistener/
   * http://www.gousios.gr/blog/rx-vanity-pullreqs/
+
+* [Hot and Cold Observables Explains](http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx)
+* [Use subject or not](http://davesexton.com/blog/post/To-Use-Subject-Or-Not-To-Use-Subject.aspx)
+* [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
 
 ### FP
 * [A book about functional programming in JavaScript.](https://github.com/getify/Functional-Light-JS/)
