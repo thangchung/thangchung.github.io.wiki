@@ -6,6 +6,7 @@
   * http://joseoncode.com/2011/06/17/event-driven-http-server-in-c-with-rx-and-httplistener/
   * http://www.gousios.gr/blog/rx-vanity-pullreqs/
 
+### Best articles about FRP
 * [Hot and Cold Observables Explains](http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx)
 * [Use subject or not](http://davesexton.com/blog/post/To-Use-Subject-Or-Not-To-Use-Subject.aspx)
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
