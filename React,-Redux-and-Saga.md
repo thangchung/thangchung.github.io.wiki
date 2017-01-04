@@ -5,5 +5,7 @@
 * [Solving Redux’s shortcoming in 150 LOCs](https://medium.com/@matt.krick/solving-redux-s-shortcoming-in-150-locs-540979ce6cf9#.h5rm42z42)
 * [How to handle state in React](https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c#.2290ekr6f) and [How to handle React context in a reliable way.](How to handle React context in a reliable way.)
 
+### Books 
+* [Redux without profanity](https://tonyhb.gitbooks.io/redux-without-profanity/content/index.html)
 
 ### Saga
