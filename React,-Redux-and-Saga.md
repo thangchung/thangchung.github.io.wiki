@@ -1,5 +1,6 @@
 ### React
 * [Top 10-2016](https://medium.mybridge.co/react-js-top-10-articles-in-november-b3c378ae8daa#.prvs07gxt)
+* [Reactive MVC and the Virtual DOM](http://futurice.com/blog/reactive-mvc-and-the-virtual-dom)
 
 ### Redux 
 * [ReactJS Redux, the Right Way](https://reactjs.co)
