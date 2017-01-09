@@ -1,5 +1,7 @@
 ### React
 * [Top 10-2016](https://medium.mybridge.co/react-js-top-10-articles-in-november-b3c378ae8daa#.prvs07gxt)
+* [Top 10-2017](https://medium.mybridge.co/react-js-top-10-articles-of-the-year-v-2017-e95092964e49#.ai85p4sjw)
+* [React patterns](https://github.com/krasimir/react-in-patterns)
 * [Reactive MVC and the Virtual DOM](http://futurice.com/blog/reactive-mvc-and-the-virtual-dom)
 
 ### Redux 
