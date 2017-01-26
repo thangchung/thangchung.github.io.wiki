@@ -17,4 +17,9 @@
 ### Books 
 * [Redux without profanity](https://tonyhb.gitbooks.io/redux-without-profanity/content/index.html)
 
+### Patterns
+* http://reactpatterns.com/
+* https://github.com/krasimir/react-in-patterns
+
+
 ### Saga
