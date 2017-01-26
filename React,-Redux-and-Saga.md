@@ -6,6 +6,7 @@
 
 ### Redux 
 * [A cartoon intro to REDUX](https://code-cartoons.com/a-cartoon-intro-to-redux-3afb775501a6#.24k02of86)
+* [Leveling Up with React: Redux](https://css-tricks.com/learning-react-redux/)
 * [ReactJS Redux, the Right Way](https://reactjs.co)
 * [Solving Redux’s shortcoming in 150 LOCs](https://medium.com/@matt.krick/solving-redux-s-shortcoming-in-150-locs-540979ce6cf9#.h5rm42z42)
 * [How to handle state in React](https://medium.com/react-ecosystem/how-to-handle-state-in-react-6f2d3cd73a0c#.2290ekr6f) and [How to handle React context in a reliable way.](How to handle React context in a reliable way.)
