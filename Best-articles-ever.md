@@ -19,6 +19,7 @@
 - [Service discovery at Stripe](https://stripe.com/blog/service-discovery-at-stripe)
 - [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson)
 - [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 2](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-2-richardson)
+- [API style guide](https://github.com/paypal/api-standards/blob/master/api-style-guide.md)
 
 ### Functional programming
 - [Functors, Applicatives, And Monads In Pictures](http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html)
