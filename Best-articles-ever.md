@@ -17,6 +17,8 @@
 - [**Enterprise Software Architecture styles**](http://www.slideshare.net/arafkarsh/software-architecture-styles-64537120)
 - [Short, Self Contained, Correct (Compilable), Example](http://sscce.org)
 - [Service discovery at Stripe](https://stripe.com/blog/service-discovery-at-stripe)
+- [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson)
+- [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 2](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-2-richardson)
 
 ### Computer Science
 - [Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.rmqmb3xbe) - The world’s easiest introduction to Machine Learning.
