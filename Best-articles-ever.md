@@ -3,6 +3,7 @@
 - [Eventually Consistent](http://www.allthingsdistributed.com/2008/12/eventually_consistent.html)
 - [Distributed Transaction](http://adrianmarriott.net/logosroot/papers/LifeBeyondTxns.pdf) & [Distributed Transaction MSA Icebergs](http://www.grahamlea.com/2016/08/distributed-transactions-microservices-icebergs/)
   - [Compensation transaction types](https://dzone.com/articles/transactions-in-microservices)
+  - [Nobody Needs Reliable Messaging](https://www.infoq.com/articles/no-reliable-messaging)
 - [The Log: What every software engineer should know about real-time data's unifying abstraction](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)
 - [Inside Queue Models: Markov Chains](https://robharrop.github.io/maths/performance/2016/04/27/queue-models-markov-chains.html)
 - [autopilotpattern](http://autopilotpattern.io/) - The autopilot pattern automates in the code the repetitive and boring operational tasks of an application, including startup, shutdown, scaling, and recovery from anticipated failure conditions for reliability, ease of use, and improved productivity.
