@@ -10,6 +10,7 @@
 * [Hot and Cold Observables Explains](http://davesexton.com/blog/post/Hot-and-Cold-Observables.aspx)
 * [Use subject or not](http://davesexton.com/blog/post/To-Use-Subject-Or-Not-To-Use-Subject.aspx)
 * [The introduction to Reactive Programming you've been missing](https://gist.github.com/staltz/868e7e9bc2a7b8c1f754)
+* [Expert to Expert: Brian Beckman and Erik Meijer - Inside the .NET Reactive Framework (Rx)](https://channel9.msdn.com/Shows/Going+Deep/Expert-to-Expert-Brian-Beckman-and-Erik-Meijer-Inside-the-NET-Reactive-Framework-Rx)
 
 ### FP
 * [A book about functional programming in JavaScript.](https://github.com/getify/Functional-Light-JS/)
