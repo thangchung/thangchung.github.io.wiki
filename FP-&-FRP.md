@@ -1,6 +1,7 @@
 ### .NET
 * [Testing Rx Queries using Virtual Time Scheduling](https://blogs.msdn.microsoft.com/rxteam/2012/06/14/testing-rx-queries-using-virtual-time-scheduling/)
 * [How Functional Reactive Programming (FRP) is Changing the Face of Web Development](http://www.codemag.com/article/1601071)
+* [The blog has a lot of article about FP in .NET](https://weblogs.asp.net/dixin/category-theory-via-c-sharp-16-more-monads-lazy-func-nullable-parallelquery-and-iobservale)
 * Sample codes
   * https://gist.github.com/gousiosg/5290793
   * http://joseoncode.com/2011/06/17/event-driven-http-server-in-c-with-rx-and-httplistener/
