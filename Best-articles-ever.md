@@ -32,6 +32,9 @@
 - [Awesome talks](https://github.com/JanVanRyswyck/awesome-talks)
 - [Simple make easy](https://www.infoq.com/presentations/Simple-Made-Easy)
 
+### Patterns
+- https://github.com/kamranahmedse/design-patterns-for-humans
+
 ## Front-end
 - [ecma262](https://tc39.github.io/ecma262/) - ECMAScript® 2017 Language Specification. And [Stage of process](https://tc39.github.io/process-document/) - like babel stage 0, stage 1, ... explanation.
 - [How browser works](http://taligarsiel.com/Projects/howbrowserswork1.htm)
