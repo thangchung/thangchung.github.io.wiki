@@ -42,3 +42,4 @@
 - [7 Principles of Rich Web Applications](http://rauchg.com/2014/7-principles-of-rich-web-applications/)
 - [Best practices to have a good UI/UX](http://goodui.org/)
 - [Ideal HTTP Performance](https://www.mnot.net/blog/2016/04/22/ideal-http)
+- [Front-End Developer Handbook 2017](https://frontendmasters.gitbooks.io/front-end-handbook-2017/content/)
