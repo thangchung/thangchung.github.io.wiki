@@ -6,6 +6,7 @@
 - [reddit](https://www.reddit.com) - The news and articles for developers.
 - [dzone](https://dzone.com) - Software Developers hub.
 - [hackernews](https://news.ycombinator.com/) - The news from developers.
+- [hackernews (**new**)](http://hckrnews.com/)
 - [Best of JS](http://bestof.js.org/)
 
 ## Blogs & slides of geeks
