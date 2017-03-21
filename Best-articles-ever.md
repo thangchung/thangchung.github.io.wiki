@@ -1,7 +1,8 @@
 ## Base knowledge 
 - [CAP theorem](https://www.semanticscholar.org/paper/Perspectives-on-the-CAP-Theorem-Gilbert-Lynch/0b0aaf71707a8247b35822f91a95319f1c97476c/pdf)
 - [Eventually Consistent](http://www.allthingsdistributed.com/2008/12/eventually_consistent.html)
-- [Distributed Transaction](http://adrianmarriott.net/logosroot/papers/LifeBeyondTxns.pdf) & [Distributed Transaction MSA Icebergs](http://www.grahamlea.com/2016/08/distributed-transactions-microservices-icebergs/)
+- [Distributed Transaction](http://adrianmarriott.net/logosroot/papers/LifeBeyondTxns.pdf), [Your Coffee Shop Doesn’t
+Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Software_Design_2PC.pdf) & [Distributed Transaction MSA Icebergs](http://www.grahamlea.com/2016/08/distributed-transactions-microservices-icebergs/)
   - [Compensation transaction types](https://dzone.com/articles/transactions-in-microservices)
   - [Nobody Needs Reliable Messaging](https://www.infoq.com/articles/no-reliable-messaging)
   - [Saga Persistence and Event-Driven Architectures](http://udidahan.com/2009/04/20/saga-persistence-and-event-driven-architectures/)
