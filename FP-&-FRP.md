@@ -24,3 +24,4 @@
 
 ### Misc
 * [Intro to FRP](http://www.pacoworks.com/intro-to-frp/) & [Intro to FRP extensions](http://blog.webrunners.de/series/reactive-extensions/)
+* [jQuery is a Monad](https://importantshock.wordpress.com/2009/01/18/jquery-is-a-monad/)
