@@ -1,7 +1,7 @@
 ### .NET
+* [**LINQ via C# series**](https://weblogs.asp.net/dixin/linq-via-csharp) - plus [LINQ and Functional Paradigm](https://weblogs.asp.net/dixin/introducing-linq-3-waht-is-functional-programming)
 * [Testing Rx Queries using Virtual Time Scheduling](https://blogs.msdn.microsoft.com/rxteam/2012/06/14/testing-rx-queries-using-virtual-time-scheduling/)
 * [How Functional Reactive Programming (FRP) is Changing the Face of Web Development](http://www.codemag.com/article/1601071)
-* [The blog has a lot of article about FP in .NET](https://weblogs.asp.net/dixin/category-theory-via-c-sharp-16-more-monads-lazy-func-nullable-parallelquery-and-iobservale)
 * Sample codes
   * https://gist.github.com/gousiosg/5290793
   * http://joseoncode.com/2011/06/17/event-driven-http-server-in-c-with-rx-and-httplistener/
