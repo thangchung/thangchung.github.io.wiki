@@ -1,3 +1,6 @@
+### Core concepts
+* [All About Monads](https://wiki.haskell.org/All_About_Monads)
+
 ### .NET
 * [**LINQ via C# series**](https://weblogs.asp.net/dixin/linq-via-csharp) - plus [LINQ and Functional Paradigm](https://weblogs.asp.net/dixin/introducing-linq-3-waht-is-functional-programming)
 * [**Easy explaination about FP (C#, F# and Haskell)**](http://www.davesquared.net/categories/functional-programming/)
