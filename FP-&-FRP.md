@@ -1,9 +1,10 @@
 ### Core concepts
 * [All About Monads](https://wiki.haskell.org/All_About_Monads)
+* [**Easy explanation about FP (C#, F# and Haskell)**](http://www.davesquared.net/categories/functional-programming/)
 
 ### .NET
 * [**LINQ via C# series**](https://weblogs.asp.net/dixin/linq-via-csharp) - plus [LINQ and Functional Paradigm](https://weblogs.asp.net/dixin/introducing-linq-3-waht-is-functional-programming)
-* [**Easy explaination about FP (C#, F# and Haskell)**](http://www.davesquared.net/categories/functional-programming/)
+
 * [Testing Rx Queries using Virtual Time Scheduling](https://blogs.msdn.microsoft.com/rxteam/2012/06/14/testing-rx-queries-using-virtual-time-scheduling/)
 * [How Functional Reactive Programming (FRP) is Changing the Face of Web Development](http://www.codemag.com/article/1601071)
 * Sample codes
