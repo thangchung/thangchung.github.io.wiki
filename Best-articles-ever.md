@@ -32,6 +32,7 @@ Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Sof
 
 ### Computer Science
 - [Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.rmqmb3xbe) - The world’s easiest introduction to Machine Learning.
+- [Learn how to design large-scale systems](https://github.com/donnemartin/system-design-primer)
 
 ### Presentation
 - [Awesome talks](https://github.com/JanVanRyswyck/awesome-talks)
