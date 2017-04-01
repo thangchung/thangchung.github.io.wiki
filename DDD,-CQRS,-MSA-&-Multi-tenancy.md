@@ -13,6 +13,7 @@
 - [Slides in many topics](https://github.com/wasadigi/Teaching-MSE-SoftwareEngineeringAndArchitecture/tree/master/slides)
 
 ### **CQRS**
+- [How to make simple CQRS implementation without Event Sourcing](http://vitiy.info/how-to-make-simple-cqrs-implementation-without-event-sourcing/)
 - [CQRS lite](https://www.codeproject.com/KB/cs/991648/BuildingBlocksSmall.png)
 
 ### **Multi-tenancy**
