@@ -14,6 +14,7 @@
 
 ### **CQRS**
 - [How to make simple CQRS implementation without Event Sourcing](http://vitiy.info/how-to-make-simple-cqrs-implementation-without-event-sourcing/)
+- [Building Blocks in CQRS world à la Lokad](https://abdullin.com/post/building-blocks-in-cqrs-world-la-lokad/)
 - [CQRS lite](https://www.codeproject.com/KB/cs/991648/BuildingBlocksSmall.png)
 
 ### **Multi-tenancy**
