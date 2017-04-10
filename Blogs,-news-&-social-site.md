@@ -8,6 +8,7 @@
 - [hackernews](https://news.ycombinator.com/) - The news from developers.
 - [hackernews (**new**)](http://hckrnews.com/)
 - [Best of JS](http://bestof.js.org/)
+- [kipalog](https://kipalog.com)
 
 ## Blogs & slides of geeks
 ### Slides
