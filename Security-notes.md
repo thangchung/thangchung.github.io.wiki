@@ -5,6 +5,7 @@
 - [CWE/SANS TOP 25 Most Dangerous Software Errors](https://www.sans.org/top25-software-errors/)
 - https://portswigger.net/KnowledgeBase/Issues/
 - http://blog.portswigger.net/2016/11/backslash-powered-scanning-hunting.html
+- [.NET Secure Coding Guidelines](https://msdn.microsoft.com/en-us/library/8a3x2b7f(v=vs.110).aspx)
 
 ## Web
 - [Security Blog](http://nordicapis.com/) - A lot of articles about security (OAuth, OpenId Connect...)
