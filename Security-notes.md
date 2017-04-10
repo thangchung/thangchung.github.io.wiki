@@ -1,6 +1,7 @@
 ## Standard
 - [OWASP Code Sprint 2017](https://www.owasp.org/index.php/OWASP_Code_Sprint_2017)
 - [CWE-SANS](https://cwe.mitre.org/data/index.html)
+- [CWE/SANS TOP 25 Most Dangerous Software Errors](https://www.sans.org/top25-software-errors/)
 - https://portswigger.net/KnowledgeBase/Issues/
 - http://blog.portswigger.net/2016/11/backslash-powered-scanning-hunting.html
 
@@ -8,6 +9,9 @@
 - [Security Blog](http://nordicapis.com/) - A lot of articles about security (OAuth, OpenId Connect...)
 - [MSA Security questions](http://www.grahamlea.com/2015/07/microservices-security-questions/)
 - [Top 10 for Web MVC - CommonLibs applying](http://www.codeproject.com/Articles/1116318/Points-to-Secure-Your-ASP-NET-MVC-Applications)
+
+## Mobile
+- [OWASP Mobile Application Security Verification Standard](https://github.com/OWASP/owasp-masvs)
 
 ## Articles
 - [Cloud Security Standards](http://www.twobotechnologies.com/blog/2012/08/cloud-security-standards.html) - OAuth 2.0 & Open Connect
