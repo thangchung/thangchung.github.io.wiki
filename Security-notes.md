@@ -1,4 +1,5 @@
 ## Standard
+- [OWASP Code Sprint 2017](https://www.owasp.org/index.php/OWASP_Code_Sprint_2017)
 - [CWE-SANS](https://cwe.mitre.org/data/index.html)
 - https://portswigger.net/KnowledgeBase/Issues/
 - http://blog.portswigger.net/2016/11/backslash-powered-scanning-hunting.html
