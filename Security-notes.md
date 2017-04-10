@@ -1,5 +1,6 @@
 ## Standard
 - [OWASP Code Sprint 2017](https://www.owasp.org/index.php/OWASP_Code_Sprint_2017)
+- [Code review guidance](https://www.owasp.org/index.php/Category:OWASP_Code_Review_Project)
 - [CWE-SANS](https://cwe.mitre.org/data/index.html)
 - [CWE/SANS TOP 25 Most Dangerous Software Errors](https://www.sans.org/top25-software-errors/)
 - https://portswigger.net/KnowledgeBase/Issues/
