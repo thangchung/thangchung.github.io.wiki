@@ -1,3 +1,8 @@
+## Standard
+- [CWE-SANS](https://cwe.mitre.org/data/index.html)
+- https://portswigger.net/KnowledgeBase/Issues/
+- http://blog.portswigger.net/2016/11/backslash-powered-scanning-hunting.html
+
 ## Web
 - [Security Blog](http://nordicapis.com/) - A lot of articles about security (OAuth, OpenId Connect...)
 - [MSA Security questions](http://www.grahamlea.com/2015/07/microservices-security-questions/)
