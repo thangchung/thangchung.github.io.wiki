@@ -7,3 +7,24 @@
 * Sync data from mobile to service (React Native, PouchDB, CouchDB, NodeJS and .NET Core), sync from NoSQL to RDBMS via message queue:
   * https://hackernoon.com/introducing-redux-offline-offline-first-architecture-for-progressive-web-applications-and-react-68c5167ecfe0
   * https://www.theodo.fr/blog/2014/11/how-to-build-web-applications-work-offline-pouchdb/ 
+
+### BlogCore
+* Clean architecture
+  * https://www.tutorialspoint.com/software_architecture_design/component_based_architecture.htm
+  * https://github.com/josecuellar/Onion-DDD-Tooling-DotNET
+  * https://github.com/warden-stack
+  * https://github.com/noordwind/Collectively.Common
+  * **https://github.com/ardalis/ddd-guestbook**
+  * **https://github.com/ardalis/CleanArchitecture**
+  * https://www.dropbox.com/home?preview=Domain-Driven+ASP.NET+Core+Applications.pdf
+  * https://medium.com/@stephanhoekstra/clean-architecture-in-net-8eed6c224c50
+  * **https://github.com/stephanhoekstra/clean-architecture**
+* https://stackoverflow.com/questions/8012970/yii-blog-comment-model-with-multimodel-form
+* http://www.apphp.com/tutorials/index.php?page=multilanguage-database-design-in-mysql
+* Samples
+  * https://github.com/joeaudette/cloudscribe.SimpleContent
+  * http://www.dotnetswede.com/building-a-blog-using-asp-net-core/
+  * https://github.com/PiranhaCMS/piranha.core
+  * **https://github.com/madskristensen/MiniBlog**
+  * **https://github.com/rxtur/BlogEngine.NET**
+  * https://github.com/miguelgrinberg/microblog and [series of features](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
