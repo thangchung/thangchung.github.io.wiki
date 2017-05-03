@@ -7,6 +7,9 @@
 - http://blog.portswigger.net/2016/11/backslash-powered-scanning-hunting.html
 - [.NET Secure Coding Guidelines](https://msdn.microsoft.com/en-us/library/8a3x2b7f(v=vs.110).aspx)
 
+## Secure coding
+- [Web Application Secure Coding Practices for Go language](https://checkmarx.gitbooks.io/go-scp/content/)
+
 ## Web
 - [Security Blog](http://nordicapis.com/) - A lot of articles about security (OAuth, OpenId Connect...)
 - [MSA Security questions](http://www.grahamlea.com/2015/07/microservices-security-questions/)
