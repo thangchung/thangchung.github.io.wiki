@@ -16,6 +16,7 @@
 
 ### Books 
 * [Redux without profanity](https://tonyhb.gitbooks.io/redux-without-profanity/content/index.html)
+* [React in depth](https://developmentarc.gitbooks.io/react-indepth)
 
 ### Patterns
 * http://reactpatterns.com/
