@@ -1,3 +1,5 @@
+- [Microservices in Practice - Key Architectural Concepts of an MSA](http://wso2.com/whitepapers/microservices-in-practice-key-architectural-concepts-of-an-msa/)
+- [Design First or Code First: What’s the Best Approach to API Development?](https://swaggerhub.com/blog/api-design/design-first-or-code-first-api-development/)
 - [Best practices](http://www.vinaysahni.com/best-practices-for-building-a-microservice-architecture) & [best practices from Netflix](https://www.nginx.com/blog/microservices-at-netflix-architectural-best-practices/) - (*) very cool
 - [MSA in practice](https://kasunpanorama.blogspot.com/2015/11/microservices-in-practice.html) - (*) very cool
 - [12 factors applied to MSA](https://www.nginx.com/blog/microservices-reference-architecture-nginx-twelve-factor-app/)
