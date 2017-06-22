@@ -7,6 +7,7 @@ Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Sof
   - [Nobody Needs Reliable Messaging](https://www.infoq.com/articles/no-reliable-messaging)
   - [Saga Persistence and Event-Driven Architectures](http://udidahan.com/2009/04/20/saga-persistence-and-event-driven-architectures/)
   - [Saga patterns](https://lostechies.com/jimmybogard/2013/05/14/saga-patterns-wrap-up/)
+- [The evolution of scalable microservices](https://www.oreilly.com/ideas/the-evolution-of-scalable-microservices)
 - [The Log: What every software engineer should know about real-time data's unifying abstraction](https://engineering.linkedin.com/distributed-systems/log-what-every-software-engineer-should-know-about-real-time-datas-unifying)
 - [Inside Queue Models: Markov Chains](https://robharrop.github.io/maths/performance/2016/04/27/queue-models-markov-chains.html)
 - [autopilotpattern](http://autopilotpattern.io/) - The autopilot pattern automates in the code the repetitive and boring operational tasks of an application, including startup, shutdown, scaling, and recovery from anticipated failure conditions for reliability, ease of use, and improved productivity.
