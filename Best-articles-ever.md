@@ -25,6 +25,7 @@ Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Sof
 - [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson)
 - [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 2](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-2-richardson)
 - [API style guide](https://github.com/paypal/api-standards/blob/master/api-style-guide.md)
+- [ORM anti-pattern series](http://www.mehdi-khalili.com/orm-anti-patterns-series)
 
 ### Algorithms
 - [The Best of the 20th Century: Editors Name Top 10 Algorithms](http://www.uta.edu/faculty/rcli/TopTen/topten.pdf)
