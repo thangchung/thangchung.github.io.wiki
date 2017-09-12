@@ -6,6 +6,10 @@
 - [Building an application using MSA & CQRS from IBM using Axon](https://www.ibm.com/developerworks/cloud/library/cl-build-app-using-microservices-and-cqrs-trs/index.html)
 - [Wy we use psake for .NET project](https://www.pluralsight.com/blog/software-development/psake-better-build-system-net)
 
+## Social Networks
+- [Social network with Azure stack](https://docs.microsoft.com/en-us/azure/cosmos-db/social-media-apps)
+- [Chat database schema](https://github.com/yoosuf/Messenger)
+
 ## Experiment 
 - [Simple Redux](https://css-tricks.com/learning-react-redux/) - Explain very details for building the react-redux stack
 - [RxJS with ReactJS](http://michalzalecki.com/use-rxjs-with-react/) - Use RxJS with React
