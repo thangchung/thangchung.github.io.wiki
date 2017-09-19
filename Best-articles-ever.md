@@ -48,6 +48,7 @@ Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Sof
 - [ecma262](https://tc39.github.io/ecma262/) - ECMAScript® 2017 Language Specification. And [Stage of process](https://tc39.github.io/process-document/) - like babel stage 0, stage 1, ... explanation.
 - [How browser works](http://taligarsiel.com/Projects/howbrowserswork1.htm)
 - [7 Principles of Rich Web Applications](http://rauchg.com/2014/7-principles-of-rich-web-applications/)
+- [How JavaScript works: an overview of the engine, the runtime, and the call stack](https://blog.sessionstack.com/how-does-javascript-actually-work-part-1-b0bacc073cf)
 - [What you should know to really understand the Node.js Event Loop](https://medium.com/the-node-js-collection/what-you-should-know-to-really-understand-the-node-js-event-loop-and-its-metrics-c4907b19da4c)
 - [Best practices to have a good UI/UX](http://goodui.org/)
 - [Ideal HTTP Performance](https://www.mnot.net/blog/2016/04/22/ideal-http)
