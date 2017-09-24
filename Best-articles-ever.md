@@ -37,6 +37,9 @@ Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Sof
 - [Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.rmqmb3xbe) - The world’s easiest introduction to Machine Learning.
 - [Learn how to design large-scale systems](https://github.com/donnemartin/system-design-primer)
 
+### Blockchain
+- [Programming Blockchain in C#](https://programmingblockchain.gitbooks.io/programmingblockchain/)
+
 ### Presentation
 - [Awesome talks](https://github.com/JanVanRyswyck/awesome-talks)
 - [Simple make easy](https://www.infoq.com/presentations/Simple-Made-Easy)
