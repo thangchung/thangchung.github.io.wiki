@@ -33,6 +33,7 @@ Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Sof
 
 ### Functional programming
 - [Functors, Applicatives, And Monads In Pictures](http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html)
+- [Category Theory for Programmers book](https://github.com/hmemcpy/milewski-ctfp-pdf)
 
 ### Computer Science
 - [Machine Learning is Fun!](https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471#.rmqmb3xbe) - The world’s easiest introduction to Machine Learning.
