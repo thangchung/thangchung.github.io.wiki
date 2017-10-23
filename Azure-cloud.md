@@ -1,3 +1,6 @@
+### Azure
+* [Cloud Architecture Pattern: Azure Service Fabric and Microservices - Part 2 (Logical Architecture)](https://blog.nilayparikh.com/azure/services/cloud-architecture-pattern-azure-service-fabric-and-microservices-part-2-logical-architecture/)
+
 ### Articles
 * [Microsoft Azure - Azure Service Fabric and the Microservices Architecture](https://msdn.microsoft.com/en-us/magazine/mt595752.aspx?f=255&MSPPError=-2147217396)
 * [A Tryst with Microservices on Microsoft Azure ServiceFabric - Multi-tenancy](https://medium.com/@TwittArchan/a-tryst-with-microservices-on-microsoft-azure-servicefabric-cd289b5ffd3c#.a5nbva3sc)
