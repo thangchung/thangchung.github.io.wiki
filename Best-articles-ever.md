@@ -32,6 +32,7 @@ Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Sof
 - [The Best of the 20th Century: Editors Name Top 10 Algorithms](http://www.uta.edu/faculty/rcli/TopTen/topten.pdf)
 
 ### Functional programming
+- [Category Theory for Programmers](https://bartoszmilewski.com/2014/10/28/category-theory-for-programmers-the-preface)
 - [Functors, Applicatives, And Monads In Pictures](http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.html)
 - [Category Theory for Programmers book](https://github.com/hmemcpy/milewski-ctfp-pdf)
 
