@@ -27,3 +27,16 @@
 
 ### Others
 * https://github.com/enaqx/awesome-react#real-apps
+
+### Notes
+- Component vs PureComponent
+
+The major difference between React.PureComponent and React.Component is PureComponent does a shallow comparison on state change. It means that when comparing scalar values it compares their values, but when comparing objects it compares only references. It helps to improve the performance of the app.
+
+You should go for React.PureComponent when you can satisfy any of the below conditions.
+
+1. State/Props should be an immutable object
+2. State/Props should not have a hierarchy
+3. You should call forceUpdate when data changes
+
+
