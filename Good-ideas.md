@@ -8,6 +8,16 @@
   * https://hackernoon.com/introducing-redux-offline-offline-first-architecture-for-progressive-web-applications-and-react-68c5167ecfe0
   * https://www.theodo.fr/blog/2014/11/how-to-build-web-applications-work-offline-pouchdb/ 
 
+### Top of everything
+- Because we all know people like statistic information so that we can build up a micro-site that can help people to create the list of everything. A lot of examples out there, but it is the quite broad range, we can make it better by limiting it, and open up to the world extending.
+  - https://list.ly 
+  - http://content.time.com/time/specials/packages/article/0,28804,1945379_1944230,00.html
+  - http://www.strangelist.com
+  - https://www.thetoptens.com
+  - http://www.listotop.com
+  - http://listverse.com
+  - ... (googling it)
+
 ### BlogCore
 * Clean architecture
   * https://www.tutorialspoint.com/software_architecture_design/component_based_architecture.htm
