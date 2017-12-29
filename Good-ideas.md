@@ -18,6 +18,14 @@
   - http://listverse.com
   - ... (googling it)
 
+- Some of Vietnam sites as following
+  - https://top10suthat.com
+  - http://toplist.vn
+  - https://10hay.com
+  - https://danhsachtop10.tk
+  - https://xeptop.com
+  - https://www.tieubieu.com
+
 ### BlogCore
 * Clean architecture
   * https://www.tutorialspoint.com/software_architecture_design/component_based_architecture.htm
