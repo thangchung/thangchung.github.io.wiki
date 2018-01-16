@@ -20,6 +20,7 @@
 - [CQRS lite](https://www.codeproject.com/KB/cs/991648/BuildingBlocksSmall.png)
 
 ### **Multi-tenancy**
+- Samples: [Discuss](https://github.com/IdentityServer/IdentityServer4/issues/442), [IdsvrMultiTenantExample](https://github.com/khelben/IdsvrMultiTenantExample) and [IdentityServer4.MultiTenant)](https://github.com/schatekar/IdentityServer4.MultiTenant/blob/master/src/IdentityServer4.MultiTenant)
 - [Identity management for multitenant applications in Microsoft Azure](https://docs.microsoft.com/en-us/azure/guidance/guidance-multitenant-identity)
 - [Scaling a Multi-Tenant Application with Azure DocumentDB](https://azure.microsoft.com/en-gb/blog/scaling-a-multi-tenant-application-with-azure-documentdb-2/)
 - [Building a Secure, Multi-Tenant Docker-based Platform as a Service - Part 1 - Design Considerations](https://engineering.catalyze.io/Building-a-secure-multi-tenant-Docker-based-Platform-as-a-Service-Part-1-Design-Considerations.html)
