@@ -21,7 +21,8 @@
 ## Articles
 - [Cloud Security Standards](http://www.twobotechnologies.com/blog/2012/08/cloud-security-standards.html) - OAuth 2.0 & Open Connect
 - [OAuth & OpenId Connect in depth](http://nordicapis.com/api-security-oauth-openid-connect-depth)
-- [Preventing XSS in ASP.NET Made Easy](https://lockmedown.com/preventing-xss-in-asp-net-made-easy/)
+- [Preventing XSS in ASP.NET Made Easy](https://lockmedown.com/preventing-xss-in-asp-net-made-easy)
+- [How botnet works](https://blog.emsisoft.com/2017/05/23/what-is-a-botnet)
 
 ## Source codes
 - [microservice-security](https://github.com/william-tran/microservice-security) - The implementation security in MSA using spring security
