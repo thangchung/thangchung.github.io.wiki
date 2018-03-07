@@ -8,6 +8,10 @@
   * https://hackernoon.com/introducing-redux-offline-offline-first-architecture-for-progressive-web-applications-and-react-68c5167ecfe0
   * https://www.theodo.fr/blog/2014/11/how-to-build-web-applications-work-offline-pouchdb/ 
 
+### Bookmark social network
+- Helping out people to save, share, and discover what interesting things in the social
+- Just look like http://b.hatena.ne.jp/guide
+
 ### Top of everything
 - Because we all know people like statistic information so that we can build up a micro-site that can help people to create the list of everything. A lot of examples out there, but it is the quite broad range, we can make it better by limiting it, and open up to the world extending.
   - https://list.ly 
