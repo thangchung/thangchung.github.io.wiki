@@ -1,5 +1,9 @@
 **A ton of papers** in software development and algorithm in [papers-we-love](https://github.com/papers-we-love/papers-we-love)
 
+[**High Scalability, High Availability, and High Stability Back-end Design Patterns**](https://github.com/binhnguyennus/awesome-scalability)
+
+[**A collection of (mostly) technical things every software developer should know**](https://github.com/mr-mig/every-programmer-should-know)
+
 ## Base knowledge 
 - [CAP theorem](https://www.semanticscholar.org/paper/Perspectives-on-the-CAP-Theorem-Gilbert-Lynch/0b0aaf71707a8247b35822f91a95319f1c97476c/pdf)
 - [Eventually Consistent](http://www.allthingsdistributed.com/2008/12/eventually_consistent.html)
@@ -24,11 +28,10 @@ Use Two-Phase Commit](http://www.enterpriseintegrationpatterns.com/docs/IEEE_Sof
 - [**Enterprise Software Architecture styles**](http://www.slideshare.net/arafkarsh/software-architecture-styles-64537120)
 - [Short, Self Contained, Correct (Compilable), Example](http://sscce.org)
 - [Service discovery at Stripe](https://stripe.com/blog/service-discovery-at-stripe)
-- [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson)
-- [Developing Transactional Microservices Using Aggregates, Event Sourcing and CQRS - Part 2](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-2-richardson)
+- [Developing Transactional Microservices Using Aggregates, Event Sourcing, and CQRS - Part 1](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-1-richardson)
+- [Developing Transactional Microservices Using Aggregates, Event Sourcing, and CQRS - Part 2](https://www.infoq.com/articles/microservices-aggregates-events-cqrs-part-2-richardson)
 - [API style guide](https://github.com/paypal/api-standards/blob/master/api-style-guide.md)
 - [ORM anti-pattern series](http://www.mehdi-khalili.com/orm-anti-patterns-series)
-- [**A collection of (mostly) technical things every software developer should know**](https://github.com/mr-mig/every-programmer-should-know)
 
 ### Algorithms
 - [The Best of the 20th Century: Editors Name Top 10 Algorithms](http://www.uta.edu/faculty/rcli/TopTen/topten.pdf)
