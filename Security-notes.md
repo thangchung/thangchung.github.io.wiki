@@ -7,6 +7,10 @@
 - http://blog.portswigger.net/2016/11/backslash-powered-scanning-hunting.html
 - [.NET Secure Coding Guidelines](https://msdn.microsoft.com/en-us/library/8a3x2b7f(v=vs.110).aspx)
 
+## GDPR
+- [ASP.NET Core 2.1.0-preview1: GDPR enhancements](https://blogs.msdn.microsoft.com/webdev/2018/03/04/asp-net-core-2-1-0-preview1-gdpr-enhancements/)
+- [A PRACTICAL GUIDE FOR DEVELOPERS](https://techblog.bozho.net/gdpr-practical-guide-developers/)
+
 ## Secure coding
 - [Web Application Secure Coding Practices for Go language](https://checkmarx.gitbooks.io/go-scp/content/)
 
