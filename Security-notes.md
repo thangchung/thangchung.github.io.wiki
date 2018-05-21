@@ -10,6 +10,8 @@
 ## GDPR
 - [ASP.NET Core 2.1.0-preview1: GDPR enhancements](https://blogs.msdn.microsoft.com/webdev/2018/03/04/asp-net-core-2-1-0-preview1-gdpr-enhancements/)
 - [A PRACTICAL GUIDE FOR DEVELOPERS](https://techblog.bozho.net/gdpr-practical-guide-developers/) & discussion in [hackernews](https://news.ycombinator.com/item?id=16508435)
+- [How GDPR Will Change The Way You Develop](https://www.smashingmagazine.com/2018/02/gdpr-for-web-developers/)
+- [Personal data and GDPR: practical guide for developers](https://medium.com/@victorarias/handling-personal-data-practical-guide-for-developers-b0dd24d2c82e)
 
 ## Secure coding
 - [Web Application Secure Coding Practices for Go language](https://checkmarx.gitbooks.io/go-scp/content/)
